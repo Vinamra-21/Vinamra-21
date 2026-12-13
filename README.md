@@ -4,14 +4,6 @@ Welcome to my little corner of the internet! 🚀 I'm a code-slinging, coffee-fu
 
 ---
 
-### 🛠 Tech Stack
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, Next.js, React.js, Tailwind CSS,Streamlit
-- **Backend:** Firebase, Django, Flask, Node.js, Express.js
-- **Databases:** PostgreSQL, MongoDB, Firebase, Convex
-- **Other Tools:** Git, Docker, Clerk, Kaggle, Vercel,
-
----
-
 <!--### 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Vinamra-21&show_icons=true&theme=radical" alt="GitHub Stats"/>
